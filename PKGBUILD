@@ -1,6 +1,6 @@
 pkgname=python-gi-docgen
-pkgver=2025.4
-pkgrel=1
+pkgver=2025.5
+pkgrel=2
 pkgdesc="Documentation generator for GObject-based libraries"
 arch=('x86_64')
 url="https://gitlab.gnome.org/GNOME/gi-docgen"
@@ -24,7 +24,7 @@ makedepends=(
     'python-wheel'
 )
 source=(https://gitlab.gnome.org/GNOME/gi-docgen/-/archive/${pkgver}/${pkgname#*-}-${pkgver}.tar.gz)
-sha256sums=(960827bc69fe6697b6f3f50b4511ecbf1239b2f91902858559c44a17b64144ae)
+sha256sums=(59ed7cc43c7cb016f9fbe5a51a7284549247eed0de32b73d3cb8ac7dfb155830)
 
 build() {
     cd ${pkgname#*-}-${pkgver}
